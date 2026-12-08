@@ -1,0 +1,20 @@
+{
+  "name": "a_evolve",
+  "package": "a-evolve",
+  "version": "1.0.0",
+  "title": "مكتبة a_evolve للغة APL",
+  "description": "مكتبة agent_evolve للغة APL. كلمات عربية للغة APL تلف حزمة agent_evolve.",
+  "entry": "a_evolve_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "a-evolve"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "a_evolve"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-a_evolve"
+}
